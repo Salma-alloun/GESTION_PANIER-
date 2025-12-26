@@ -1,0 +1,16 @@
+﻿@page
+@model ChatModel
+
+<h2>🤖 Assistant Panier</h2>
+
+<form method="post">
+    <input name="Message" class="form-control" placeholder="Pose ta question..." />
+    <button class="btn btn-primary mt-2">Envoyer</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Response))
+{
+    <div class="alert alert-info mt-3">
+        @Model.Response
+    </div>
+}
